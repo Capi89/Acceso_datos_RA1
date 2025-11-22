@@ -1,0 +1,218 @@
+<ArrayList>
+  <item>
+    <apellidos>Aguilar Torres</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>26</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Marcos</nombre>
+  </item>
+  <item>
+    <apellidos>Alarcón Pérez</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>23</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Beatriz</nombre>
+  </item>
+  <item>
+    <apellidos>Alonso García</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>28</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Sergio</nombre>
+  </item>
+  <item>
+    <apellidos>Aranda Ruiz</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>24</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Lucía</nombre>
+  </item>
+  <item>
+    <apellidos>Barrera Ibáñez</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>21</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Carmen</nombre>
+  </item>
+  <item>
+    <apellidos>Caballero Ortega</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>29</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Andrés</nombre>
+  </item>
+  <item>
+    <apellidos>Calvo Martínez</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>22</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Paula</nombre>
+  </item>
+  <item>
+    <apellidos>Cano Sáez</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>25</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Adriana</nombre>
+  </item>
+  <item>
+    <apellidos>Castillo Fernández</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>20</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Hugo</nombre>
+  </item>
+  <item>
+    <apellidos>Díaz Navarro</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>31</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Marta</nombre>
+  </item>
+  <item>
+    <apellidos>Escudero León</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>19</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Patricia</nombre>
+  </item>
+  <item>
+    <apellidos>Fernández Bravo</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>24</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Irene</nombre>
+  </item>
+  <item>
+    <apellidos>García Serrano</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>30</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Alejandro</nombre>
+  </item>
+  <item>
+    <apellidos>Gil Torres</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>32</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Laura</nombre>
+  </item>
+  <item>
+    <apellidos>Gómez Vidal</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>27</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>David</nombre>
+  </item>
+  <item>
+    <apellidos>González Duarte</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>23</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Elena</nombre>
+  </item>
+  <item>
+    <apellidos>Ibáñez Romero</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>25</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Claudia</nombre>
+  </item>
+  <item>
+    <apellidos>Martínez Ríos</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>20</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Nuria</nombre>
+  </item>
+  <item>
+    <apellidos>Molina Vega</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>28</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Alberto</nombre>
+  </item>
+  <item>
+    <apellidos>Ortega Cruz</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>26</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Daniel</nombre>
+  </item>
+  <item>
+    <apellidos>Ramírez Sánchez</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>37</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Iván</nombre>
+  </item>
+  <item>
+    <apellidos>Romero García</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>24</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Lucía</nombre>
+  </item>
+  <item>
+    <apellidos>Sánchez Molina</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>41</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Pablo</nombre>
+  </item>
+  <item>
+    <apellidos>Torres Gil</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>21</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Ana</nombre>
+  </item>
+  <item>
+    <apellidos>Valera León</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>30</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Víctor</nombre>
+  </item>
+  <item>
+    <apellidos>Vidal Herrera</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>38</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>José</nombre>
+  </item>
+  <item>
+    <apellidos>Zapata Gómez</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\daw1.csv</archivo>
+    <edad>28</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaPrimeroDaw/>
+    <nombre>Elena</nombre>
+  </item>
+</ArrayList>

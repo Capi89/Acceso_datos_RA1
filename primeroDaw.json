@@ -1,0 +1,137 @@
+[
+  {
+    "nombre": "Marcos",
+    "apellidos": "Aguilar Torres",
+    "edad": 26
+  },
+  {
+    "nombre": "Beatriz",
+    "apellidos": "Alarcón Pérez",
+    "edad": 23
+  },
+  {
+    "nombre": "Sergio",
+    "apellidos": "Alonso García",
+    "edad": 28
+  },
+  {
+    "nombre": "Lucía",
+    "apellidos": "Aranda Ruiz",
+    "edad": 24
+  },
+  {
+    "nombre": "Carmen",
+    "apellidos": "Barrera Ibáñez",
+    "edad": 21
+  },
+  {
+    "nombre": "Andrés",
+    "apellidos": "Caballero Ortega",
+    "edad": 29
+  },
+  {
+    "nombre": "Paula",
+    "apellidos": "Calvo Martínez",
+    "edad": 22
+  },
+  {
+    "nombre": "Adriana",
+    "apellidos": "Cano Sáez",
+    "edad": 25
+  },
+  {
+    "nombre": "Hugo",
+    "apellidos": "Castillo Fernández",
+    "edad": 20
+  },
+  {
+    "nombre": "Marta",
+    "apellidos": "Díaz Navarro",
+    "edad": 31
+  },
+  {
+    "nombre": "Patricia",
+    "apellidos": "Escudero León",
+    "edad": 19
+  },
+  {
+    "nombre": "Irene",
+    "apellidos": "Fernández Bravo",
+    "edad": 24
+  },
+  {
+    "nombre": "Alejandro",
+    "apellidos": "García Serrano",
+    "edad": 30
+  },
+  {
+    "nombre": "Laura",
+    "apellidos": "Gil Torres",
+    "edad": 32
+  },
+  {
+    "nombre": "David",
+    "apellidos": "Gómez Vidal",
+    "edad": 27
+  },
+  {
+    "nombre": "Elena",
+    "apellidos": "González Duarte",
+    "edad": 23
+  },
+  {
+    "nombre": "Claudia",
+    "apellidos": "Ibáñez Romero",
+    "edad": 25
+  },
+  {
+    "nombre": "Nuria",
+    "apellidos": "Martínez Ríos",
+    "edad": 20
+  },
+  {
+    "nombre": "Alberto",
+    "apellidos": "Molina Vega",
+    "edad": 28
+  },
+  {
+    "nombre": "Daniel",
+    "apellidos": "Ortega Cruz",
+    "edad": 26
+  },
+  {
+    "nombre": "Iván",
+    "apellidos": "Ramírez Sánchez",
+    "edad": 37
+  },
+  {
+    "nombre": "Lucía",
+    "apellidos": "Romero García",
+    "edad": 24
+  },
+  {
+    "nombre": "Pablo",
+    "apellidos": "Sánchez Molina",
+    "edad": 41
+  },
+  {
+    "nombre": "Ana",
+    "apellidos": "Torres Gil",
+    "edad": 21
+  },
+  {
+    "nombre": "Víctor",
+    "apellidos": "Valera León",
+    "edad": 30
+  },
+  {
+    "nombre": "José",
+    "apellidos": "Vidal Herrera",
+    "edad": 38
+  },
+  {
+    "nombre": "Elena",
+    "apellidos": "Zapata Gómez",
+    "edad": 28
+  }
+]

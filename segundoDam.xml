@@ -1,0 +1,194 @@
+<ArrayList>
+  <item>
+    <apellidos>Abellán García</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>29</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Manuel</nombre>
+  </item>
+  <item>
+    <apellidos>Alonso Pérez</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>23</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Lucía</nombre>
+  </item>
+  <item>
+    <apellidos>Aranda Molina</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>32</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Javier</nombre>
+  </item>
+  <item>
+    <apellidos>Ballester Ruiz</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>21</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Carmen</nombre>
+  </item>
+  <item>
+    <apellidos>Barrera López</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>27</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>David</nombre>
+  </item>
+  <item>
+    <apellidos>Caballero Torres</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>30</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Ana</nombre>
+  </item>
+  <item>
+    <apellidos>Cano Fernández</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>22</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Laura</nombre>
+  </item>
+  <item>
+    <apellidos>Castillo Serrano</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>28</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Sergio</nombre>
+  </item>
+  <item>
+    <apellidos>Díaz Romero</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>24</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Elena</nombre>
+  </item>
+  <item>
+    <apellidos>Esteban Ortega</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>26</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Beatriz</nombre>
+  </item>
+  <item>
+    <apellidos>García León</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>20</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Paula</nombre>
+  </item>
+  <item>
+    <apellidos>Gil Navarro</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>35</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Andrés</nombre>
+  </item>
+  <item>
+    <apellidos>Gómez Ríos</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>19</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Patricia</nombre>
+  </item>
+  <item>
+    <apellidos>González Vidal</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>40</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Alberto</nombre>
+  </item>
+  <item>
+    <apellidos>Ibáñez Moreno</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>38</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Carlos</nombre>
+  </item>
+  <item>
+    <apellidos>Lozano Pérez</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>21</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Irene</nombre>
+  </item>
+  <item>
+    <apellidos>Martínez Cano</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>36</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Víctor</nombre>
+  </item>
+  <item>
+    <apellidos>Molina Sáez</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>23</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Alba</nombre>
+  </item>
+  <item>
+    <apellidos>Navarro Ruiz</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>27</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Daniel</nombre>
+  </item>
+  <item>
+    <apellidos>Pérez Duarte</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>41</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Luis</nombre>
+  </item>
+  <item>
+    <apellidos>Ramírez Torres</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>24</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Marta</nombre>
+  </item>
+  <item>
+    <apellidos>Romero Gil</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>22</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Hugo</nombre>
+  </item>
+  <item>
+    <apellidos>Sánchez Vera</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>25</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Claudia</nombre>
+  </item>
+  <item>
+    <apellidos>Vega Castillo</apellidos>
+    <archivo>C:\Users\Capitan\OneDrive\DAM\Acceso a datos\tarea1\dam2.txt</archivo>
+    <edad>20</edad>
+    <fechaRegistro>2025-11-22</fechaRegistro>
+    <listaSegundoDam/>
+    <nombre>Nuria</nombre>
+  </item>
+</ArrayList>
